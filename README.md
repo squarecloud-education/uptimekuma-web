@@ -36,9 +36,17 @@ There is no port to configure: Uptime Kuma reads the `PORT` and `HOST` variables
 
 ### 5️⃣ Create your admin account
 
-Open `https://my-uptime-kuma.squareweb.app`. If it asks which database to use, choose **SQLite**. Then create your admin account: the first person to open the page creates it, so do it before sharing the URL with anyone.
+Open `https://my-uptime-kuma.squareweb.app` and create your admin account. The project ships with no database: Uptime Kuma creates an empty one on the first start, and the first person to open the page creates the admin account, so do it right after the deploy and before sharing the URL with anyone.
 
 📖 Need more details? Read the [full Uptime Kuma guide](https://docs.squarecloud.app/en/tutorials/how-to-deploy-uptime-kuma) in the Square Cloud documentation.
+
+---
+
+## 📦 What's inside
+
+- **Uptime Kuma 1.23.17**, with its security fix for custom webhook templates and updated dependencies, and the official prebuilt web interface (`dist/`) in the release `project.zip`.
+- `db/`, the official empty database template and its patches: Uptime Kuma copies it to `data/kuma.db` on the first start.
+- `squarecloud.app`, the Square Cloud configuration file.
 
 ---
 
